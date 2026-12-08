@@ -130,15 +130,15 @@
       box-shadow: 0 0 14px rgba(239, 68, 68, 0.6);
     }
 
-    /* GRID CONFIGURADA EM 4 COLUNAS E 4 LINHAS ADAPTÁVEL À TELA DO NOTEBOOK */
+    /* GRID CONFIGURADA EM 4 COLUNAS ADAPTÁVEL À TELA DO NOTEBOOK */
     .grid-container {
       flex: 1;
       min-height: 0;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      grid-template-rows: repeat(4, minmax(0, 1fr));
-      gap: 12px 20px;
-      padding: 12px 40px;
+      grid-template-rows: repeat(5, minmax(0, 1fr));
+      gap: 10px 20px;
+      padding: 10px 40px;
       max-width: 1520px;
       width: 100%;
       margin: 0 auto;
@@ -150,7 +150,7 @@
       position: relative;
       background: linear-gradient(155deg, rgba(13, 31, 56, 0.94) 0%, rgba(7, 18, 34, 0.98) 100%);
       border-radius: 14px;
-      padding: 10px 12px;
+      padding: 8px 12px;
       text-align: center;
       color: #ffffff;
       text-decoration: none;
@@ -164,7 +164,7 @@
       align-items: center;
       justify-content: center;
       height: 100%;
-      max-height: 112px;
+      max-height: 94px;
       align-self: center;
       overflow: hidden;
       cursor: pointer;
@@ -194,14 +194,14 @@
     /* BADGE CONTADOR VERMELHO NO CANTO SUPERIOR DIREITO */
     .badge-contador {
       position: absolute;
-      top: 8px;
+      top: 7px;
       right: 10px;
       background: linear-gradient(135deg, #ff1e42 0%, #c80028 100%);
       color: #ffffff;
       font-size: 11px;
       font-weight: 800;
-      min-width: 23px;
-      height: 23px;
+      min-width: 22px;
+      height: 22px;
       padding: 0 7px;
       border-radius: 12px;
       display: flex;
@@ -302,7 +302,7 @@
     /* BADGE EM BREVE NO FORMATO CÁPSULA */
     .badge-capsula {
       position: absolute;
-      top: 8px;
+      top: 7px;
       right: 10px;
       border: 1px solid rgba(255, 255, 255, 0.22);
       background: rgba(255, 255, 255, 0.04);
@@ -319,9 +319,9 @@
 
     /* ÍCONES PADRÃO */
     .card svg {
-      width: 36px;
-      height: 36px;
-      margin-bottom: 7px;
+      width: 32px;
+      height: 32px;
+      margin-bottom: 6px;
       z-index: 1;
       stroke: #00d9ff;
       transition: transform 0.3s ease, filter 0.3s ease, stroke 0.3s ease;
@@ -337,7 +337,7 @@
 
     /* TÍTULO DO CARD */
     .card span.card-title {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 0.8px;
       text-transform: uppercase;
@@ -441,7 +441,7 @@
         padding: 16px 24px;
       }
       .card {
-        min-height: 100px;
+        min-height: 96px;
       }
       html, body {
         overflow-y: auto;
@@ -537,7 +537,7 @@
 
   <!-- ================= LINHA 2 (4 CARDS) ================= -->
 
-  <!-- 5. Análise de TAs (SLA / Perda) -->
+  <!-- 5. TA - Causa Perda -->
   <a id="card-causas-perda-tas" href="https://spi-tel.github.io/Causas-Perca-TAs/" class="card" target="_blank">
     <span id="badge-causas-perda-tas" class="badge-contador"></span>
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -546,7 +546,7 @@
       <line x1="9" y1="12" x2="15" y2="12"></line>
       <line x1="9" y1="16" x2="13" y2="16"></line>
     </svg>
-    <span class="card-title">ANÁLISE DE TAs<br>(SLA / PERDA)</span>
+    <span class="card-title">TA - CAUSA PERDA</span>
   </a>
 
   <!-- 6. TAs Online (Ícone Verde) -->
@@ -563,14 +563,16 @@
     <span class="card-title" style="color: #c9fddb;">TAS ONLINE</span>
   </a>
 
-  <!-- 7. Bairros Críticos (Em Construção) -->
-  <a id="card-bairros-criticos" class="card card-em-breve" onclick="moduloEmConstrucao('Bairros Críticos')">
-    <div class="badge-capsula">EM BREVE</div>
+  <!-- 7. Análise B2B -->
+  <a id="card-analise-b2b" href="https://spi-tel.github.io/Analise-B2B/" class="card" target="_blank">
+    <span id="badge-analise-b2b" class="badge-contador"></span>
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-      <circle cx="12" cy="10" r="3"></circle>
+      <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+      <line x1="8" y1="16" x2="8" y2="11"></line>
+      <line x1="12" y1="16" x2="12" y2="8"></line>
+      <line x1="16" y1="16" x2="16" y2="13"></line>
     </svg>
-    <span class="card-title">BAIRROS CRÍTICOS</span>
+    <span class="card-title">ANÁLISE B2B</span>
   </a>
 
   <!-- 8. Produção FAT-B (Em Construção) -->
@@ -678,6 +680,18 @@
       <line x1="12" y1="22.08" x2="12" y2="12"></line>
     </svg>
     <span class="card-title">SOBRESSALENTES</span>
+  </a>
+
+  <!-- ================= LINHA 5 ================= -->
+
+  <!-- 17. Bairros Críticos (Em Construção) -->
+  <a id="card-bairros-criticos" class="card card-em-breve" onclick="moduloEmConstrucao('Bairros Críticos')">
+    <div class="badge-capsula">EM BREVE</div>
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+      <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+    <span class="card-title">BAIRROS CRÍTICOS</span>
   </a>
 
 </div>
@@ -789,6 +803,7 @@
     if (txt.includes("perda") || txt.includes("perca")) return "badge-causas-perda-tas";
     if (txt.includes("online") || txt === "tas") return "badge-tas-online";
     if (txt.includes("volumetria") || txt.includes("historico")) return "badge-historico-volumetria";
+    if (txt.includes("b2b") || txt.includes("analise")) return "badge-analise-b2b";
     return null;
   }
 
